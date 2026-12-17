@@ -1,4 +1,3 @@
-"""Login de laboratório. Use só localmente, com dados fictícios."""
 import sqlite3
 
 db = sqlite3.connect(":memory:")
